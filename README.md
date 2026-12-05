@@ -1,3 +1,16 @@
+<!-- Professional project overview -->
+# GenAI Learning Lab — LLMs, Prompting & Evaluation
+
+> **Portfolio project | Generative AI Foundations · Hands-on Experiments**
+
+A practical learning repository for connecting Python applications to local and hosted language models. It covers provider abstraction, prompt engineering, hallucination awareness, temperature, guardrails, prompt-injection scenarios, token usage, and latency measurements through runnable experiments.
+
+**Core stack:** Python · Ollama · OpenAI-compatible APIs · python-dotenv · Docker
+
+**Explore:** LLM provider configuration · Prompt design · Guardrails · Evaluation experiments · Usage and latency metrics
+
+---
+
 # 🤖 GenAI Learning — Complete Guide
 
 > **Kya hai ye project?**  
@@ -100,7 +113,7 @@ Har API call mein track karte hain:
 
 ```bash
 # Project folder mein jao
-cd /Users/jogi/Projects/Personal/genai-learning
+cd genai-learning
 
 # Virtual environment banao (ek baar hi karna hai)
 python3 -m venv venv
